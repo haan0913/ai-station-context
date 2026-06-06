@@ -1,0 +1,17 @@
+fastmcp
+qdrant-client
+requests
+chardet
+oauthlib
+requests-oauthlib
+rank-bm25
+fastapi
+uvicorn
+pywin32
+pydantic
+sentence-transformers
+pytest
+pymupdf
+python-docx
+openpyxl
+python-pptx

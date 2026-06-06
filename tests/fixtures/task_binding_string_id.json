@@ -1,0 +1,22 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": "3",
+        "title": "Task with string id",
+        "metadata": {
+          "atlas_policy": {
+            "scope": {
+              "allowed_files": [
+                "review/REWRITE_RESEARCH_2026-04.md"
+              ],
+              "forbidden_paths": [
+                "filemind/"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

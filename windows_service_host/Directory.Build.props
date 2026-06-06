@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>..\..\..\..\hub\data\context\build\windows_service_host\obj\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+    <BaseOutputPath>..\..\..\..\hub\data\context\build\windows_service_host\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
